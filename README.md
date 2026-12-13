@@ -17,10 +17,8 @@
 
 Sou estudante de **Engenharia de Software na UNIGRAN**, com formação técnica em Informática pelo Instituto Federal do Maranhão (IFMA).
 
-
 - 🌱 Aprofundando meus conhecimentos em Java, APIs REST e Spring Boot.
 - ⚙️ Desenvolvimento Full Stack e boas práticas de engenharia de software.
-
 
 ### Tecnologias e ferramentas
 
@@ -28,14 +26,13 @@ Sou estudante de **Engenharia de Software na UNIGRAN**, com formação técnica 
   <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,nextjs,nodejs,spring,tailwind,postgres,mysql,prisma,git,github,figma" alt="Tecnologias" />
 </p>
 
-
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codebynessa&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=codebynessa&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
 </p>
-
 
 ### Vamos nos conectar?
 
